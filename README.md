@@ -1,188 +1,192 @@
-# 🧠 HR Attrition Analytics Platform
+📊 HR Attrition Analytics Platform
 
-A **production‑ready end‑to‑end Machine Learning + Analytics web application** that predicts employee attrition risk, provides HR insights, and supports data‑driven workforce decision‑making.
+An enterprise-grade end-to-end Machine Learning + Analytics system designed to predict employee attrition risk, provide HR insights, and deliver a modern executive dashboard for data-driven workforce decisions.
 
-Built to showcase **Data Analyst, Data Scientist, ML Engineer, and AI Engineer** skills in a single real‑world project.
+Built for showcasing Data Analyst • Data Scientist • ML Engineer • AI Engineer skills in a production-ready architecture.
 
----
+🚀 Live Project Overview
 
-# 🚀 Live Project Capabilities
+This platform enables HR teams to:
 
-## 📊 Analytics Dashboard
+🔮 Predict employee attrition probability
 
-* Workforce overview KPIs
-* Department‑wise attrition trends
-* Time‑series attrition analysis
-* Attrition heatmaps
-* High‑risk employee alerts
-* Executive summary insights
+📈 Monitor time-series attrition trends
 
-## 🤖 Machine Learning Prediction
+🔔 Detect high-risk employees
 
-* Trained scikit‑learn pipeline
-* Robust preprocessing with:
+🧑‍💼 Analyze department-level workforce insights
 
-  * Missing value handling
-  * One‑hot encoding with unknown category safety
-  * Feature scaling
-* Real‑time **attrition probability prediction**
-* Risk visualization using Plotly gauge chart
-* HR action recommendations based on risk level
+📊 View executive summary dashboards
 
-## 👥 HR Management System
+🔐 Manage users, roles, and authentication
 
-* Secure login authentication
-* Role‑based access:
+🏗️ System Architecture
 
-  * **Admin** – user creation & system control
-  * **HR Manager** – monitoring & analytics
-* Password reset functionality
-* Prediction logging to database
+Pipeline Flow
 
----
+Dataset → Feature Engineering → ML Training → Saved Model
+        → Streamlit HR Dashboard → Prediction API → SQLite Logs
 
-# 🏗️ Project Architecture
 
-```
+Tech Stack Layers
+
+Frontend: Streamlit HR Dashboard (light/dark adaptive UI)
+
+Backend: Python + Scikit-learn ML pipeline
+
+Database: SQLite (user + prediction logs)
+
+Visualization: Plotly interactive charts
+
+Deployment Ready: GitHub / Streamlit Cloud / Docker compatible
+
+🧠 Machine Learning Details
+Model Capabilities
+
+Attrition classification probability
+
+Handles:
+
+Categorical encoding (OneHotEncoder with unknown handling)
+
+Feature scaling
+
+Missing value safety
+
+Supports real-time HR prediction input
+
+Features Used
+
+Age
+
+Monthly Income
+
+Department
+
+Years at Company
+
+Education
+
+OverTime
+
+Job Role / Job Level
+
+Performance indicators
+
+📊 Dashboard Highlights
+Executive HR Insights
+
+Workforce distribution
+
+Department attrition comparison
+
+Risk segmentation
+
+KPI metric cards
+
+Advanced Analytics
+
+📈 Time-series attrition trend
+
+🔥 Attrition heatmap
+
+🚨 High-risk employee alerts
+
+👤 Employee profile prediction cards
+
+🔐 Role-Based Access
+Role	Permissions
+Admin	User management, password reset, full monitoring
+HR Manager	Dashboard analytics, prediction insights
+User	Attrition prediction only
+📁 Project Structure
 HR-Attrition-Analytics/
 │
 ├── app/
-│   ├── app.py                # Main Streamlit application
-│   ├── database/             # SQLite database
-│   ├── models/               # Trained ML model
-│   ├── utils/                # Helper modules
-│   └── assets/               # UI styling / icons
+│   └── app.py                # Streamlit dashboard
 │
-├── data/                     # Raw & processed datasets
-├── notebooks/                # EDA & model development
-├── requirements.txt          # Python dependencies
+├── src/
+│   ├── generate_dataset.py   # Synthetic HR dataset creator
+│   └── train_model.py        # ML training pipeline
+│
+├── data/
+│   └── hr_attrition.csv
+│
+├── models/
+│   ├── hr_attrition_model.pkl
+│   └── feature_columns.pkl
+│
+├── database/
+│   └── hr.db
+│
+├── requirements.txt
 └── README.md
-```
 
----
+⚙️ Installation & Run
+1️⃣ Clone Repository
+git clone https://github.com/Jay1212Hack/HR-Attrition-Analytics.git
+cd HR-Attrition-Analytics
 
-# 🧰 Tech Stack
-
-## Programming & ML
-
-* Python
-* Pandas, NumPy
-* Scikit‑learn
-* Joblib
-
-## Visualization
-
-* Plotly
-* Streamlit interactive UI
-
-## Backend & Storage
-
-* SQLite database
-* Authentication system
-
-## Data Science Workflow
-
-* EDA → Feature Engineering → Model Training → Deployment UI
-
----
-
-# 📈 Machine Learning Workflow
-
-1. **Data Cleaning & Feature Engineering**
-2. **Categorical Encoding + Scaling Pipeline**
-3. **Model Training (Logistic Regression / Tree‑based)**
-4. **Evaluation using Accuracy, ROC‑AUC, Confusion Matrix**
-5. **Saved production model (.pkl)**
-6. **Real‑time inference inside Streamlit app**
-
----
-
-# 🔐 Authentication & Roles
-
-| Role           | Permissions                                |
-| -------------- | ------------------------------------------ |
-| **Admin**      | Create users, reset passwords, full access |
-| **HR Manager** | View dashboards, run predictions           |
-
----
-
-# 🖥️ Installation & Setup
-
-## 1️⃣ Clone Repository
-
-```bash
-git clone https://github.com/your-username/hr-attrition-analytics.git
-cd hr-attrition-analytics
-```
-
-## 2️⃣ Create Virtual Environment
-
-```bash
+2️⃣ Create Virtual Environment
 python -m venv venv
-venv\Scripts\activate   # Windows
-# source venv/bin/activate  # Mac/Linux
-```
+venv\Scripts\activate      # Windows
 
-## 3️⃣ Install Requirements
-
-```bash
+3️⃣ Install Dependencies
 pip install -r requirements.txt
-```
 
-## 4️⃣ Run Application
+4️⃣ Generate Dataset & Train Model
+python src/generate_dataset.py
+python src/train_model.py
 
-```bash
+5️⃣ Run HR Dashboard
 streamlit run app/app.py
-```
 
----
+📸 Screenshots (Add After Upload)
 
-# 📊 Example Prediction Output
+HR Executive Dashboard
 
-* Attrition probability gauge
-* Risk category:
+Attrition Prediction Gauge
 
-  * 🟢 Low
-  * 🟡 Moderate
-  * 🔴 High
-* HR recommendation message
+Risk Heatmap
 
----
+Admin User Management
 
-# 💼 Resume‑Ready Highlights
+(You can drag screenshots into GitHub README later.)
 
-* Built **end‑to‑end ML deployment project** with UI & authentication
-* Designed **feature engineering + preprocessing pipeline** for production inference
-* Implemented **interactive HR analytics dashboards**
-* Developed **role‑based secure web application**
-* Demonstrated **real‑world business impact using ML predictions**
+💼 Resume Value
 
----
+This project demonstrates:
 
-# 🔮 Future Enhancements
+End-to-end ML lifecycle
 
-* SHAP explainability dashboard
-* Batch CSV prediction upload
-* REST API using FastAPI
-* Cloud deployment (AWS / Azure / GCP)
-* Automated retraining pipeline
+Feature engineering & model deployment
 
----
+Interactive analytics dashboard
 
-# 📜 License
+Role-based enterprise UI
 
-This project is for **educational and portfolio use**.
+Production-style architecture
 
----
+Real business HR use-case
 
-# 🙌 Author
+Perfect for roles:
 
-**SK Sivanath**
-Aspiring **Data Scientist | ML Engineer | AI Engineer**
+Data Analyst • Data Scientist • ML Engineer • AI Engineer
 
-* GitHub: [https://github.com/your-username](https://github.com/your-username)
-* LinkedIn: [https://linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+🧑‍💻 Author
 
----
+Jay Selvam
 
-⭐ If you found this project useful, please **star the repository**!
+GitHub: https://github.com/Jay1212Hack
+
+Email: jayaselvam411@gmail.com
+
+⭐ Support
+
+If you like this project:
+
+⭐ Star the repository
+
+🍴 Fork it
+
+📢 Share with recruiters
